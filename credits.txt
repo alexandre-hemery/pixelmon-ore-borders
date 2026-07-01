@@ -1,0 +1,3 @@
+Credits:
+Pixelmon: https://pixelmonmod.com/ - required dependency; no Pixelmon assets are included in this pack.
+Vanilla Tweaks: https://vanillatweaks.net/ - inspiration for the ore-border visual style.

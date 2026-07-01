@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+output/
+reports/
+sources/
+*.log
